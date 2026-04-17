@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Hi, I'm Aditya <br>B.Tech CSE (AI & ML) student at VIT Bhopal  <br><br>I’m interested in Machine Learning, Computer Vision, and building practical, real-world projects.  <br>Currently focused on improving my problem-solving skills and development fundamentals.  <br><br>Always learning and working towards becoming a better software engineer.
 
 
@@ -15,6 +15,5 @@ Hi, I'm Aditya <br>B.Tech CSE (AI & ML) student at VIT Bhopal  <br><br>I’m int
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
----
-[![](https://komarev.com/ghpvc/?username=im-ad-45&icon=0&color=0)](https://visitcount.itsvg.in)
+
 
